@@ -1,0 +1,98 @@
+{
+  "app": "Pinyin Garden",
+  "language": "English",
+  "nav": {
+    "privacy": "Privacy Policy",
+    "support": "Technical Support",
+    "languages": "Choose a language",
+    "skip": "Skip to content",
+    "operator": "Operator"
+  },
+  "privacy": {
+    "lead": "This policy covers the Pinyin Garden app for iPhone and iPad and this privacy and support website.",
+    "updated": "Last updated",
+    "date": "December 1, 2026",
+    "hostPolicy": "GitHub Privacy Statement",
+    "sections": [
+      {
+        "id": "device",
+        "title": "Data in the app",
+        "paragraphs": [
+          "You can use lessons and pronunciation examples offline, without an account. To help you pick up where you left off, the app saves your visited and completed lessons, last lesson, tracing marks and stroke progress, recent search terms, and tracing guide preference on your device.",
+          "The operator does not offer cloud sync. The app does not upload learning or usage data, include advertising, analytics, or tracking SDKs, or sell personal information. Depending on your device settings, iOS or iPadOS backups may include local app data."
+        ]
+      },
+      {
+        "id": "email",
+        "title": "Support email",
+        "paragraphs": [
+          "If you email us for support or about privacy, we receive your email address, message, and any attachments you choose to send. We use the information to respond and investigate the issue. Email service providers process the correspondence. We may also disclose information when required by law.",
+          "We keep this information for as long as necessary to handle your request or meet a legal obligation, and then delete it."
+        ]
+      },
+      {
+        "id": "choices",
+        "title": "Manage or delete your data",
+        "paragraphs": [
+          "To remove app data from your device, choose Delete App in your device settings. Offload App keeps the app data. You can manage device backups separately in system settings.",
+          "Contact {{email}} to access, correct, or delete information you sent to support, or to withdraw consent where applicable."
+        ]
+      },
+      {
+        "id": "children",
+        "title": "Children’s privacy",
+        "paragraphs": [
+          "The app requires no registration. We do not intentionally collect children’s personal information through the app. A parent or guardian can contact us for help or request deletion if a child has shared personal information by email."
+        ]
+      },
+      {
+        "id": "website",
+        "title": "Visiting this website",
+        "paragraphs": [
+          "This site is hosted on GitHub Pages. GitHub logs visitors’ IP addresses for security purposes. The site does not set cookies or add analytics or advertising trackers."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Contact and policy updates",
+        "paragraphs": [
+          "For privacy questions or requests, email {{email}}. We publish policy updates on this page and revise the date above."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "lead": "Email us if you need help with lessons, pronunciation audio, or saved learning progress.",
+    "emailAction": "Email support",
+    "sections": [
+      {
+        "id": "contact",
+        "title": "Contact technical support",
+        "paragraphs": [
+          "Email {{email}} with your app version, iOS or iPadOS version, device model, steps to reproduce the problem, and what you expected and what actually happened. You can include a screenshot with personal information covered."
+        ]
+      },
+      {
+        "id": "offline",
+        "title": "Learning offline",
+        "paragraphs": [
+          "Once the app is installed, its built-in lessons and pronunciation examples work offline. Visiting this website or sending support email requires an internet connection."
+        ]
+      },
+      {
+        "id": "sound",
+        "title": "I can’t hear the pronunciation",
+        "paragraphs": [
+          "While an example is playing, check the media volume and whether sound is routed to headphones, a Bluetooth device, or another speaker. Some lookup results may have no example audio."
+        ]
+      },
+      {
+        "id": "progress",
+        "title": "Learning progress and reinstalling",
+        "paragraphs": [
+          "Learning progress is saved on this device. Offload App keeps the app data. If you are willing to erase your local learning history, choose Delete App."
+        ]
+      }
+    ]
+  }
+}

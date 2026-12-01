@@ -1,0 +1,98 @@
+{
+  "app": "Jardim do pinyin",
+  "language": "Português",
+  "nav": {
+    "privacy": "Política de privacidade",
+    "support": "Suporte técnico",
+    "languages": "Escolher idioma",
+    "skip": "Ir para o conteúdo",
+    "operator": "Responsável"
+  },
+  "privacy": {
+    "lead": "Esta política explica como são tratados os dados na aplicação Jardim do pinyin para iPhone e iPad e neste site de suporte.",
+    "updated": "Última atualização",
+    "date": "1 de dezembro de 2026",
+    "hostPolicy": "Declaração de privacidade do GitHub",
+    "sections": [
+      {
+        "id": "device",
+        "title": "Dados guardados no dispositivo",
+        "paragraphs": [
+          "As lições, os exemplos de pronúncia, os exercícios de traçado e a pesquisa de pinyin funcionam sem ligação à internet e sem conta. Para permitir retomar a aprendizagem, a aplicação guarda no dispositivo as lições abertas e concluídas, a última lição consultada, os traços e o progresso dos exercícios, as pesquisas recentes e a preferência relativa ao guia de traçado.",
+          "O responsável pela aplicação não disponibiliza um serviço de sincronização. A aplicação não envia dados de utilização para servidores nem inclui SDKs de publicidade, análise ou rastreamento. Também não vendemos dados. Dependendo das definições do dispositivo, as cópias de segurança do sistema podem incluir os dados guardados localmente."
+        ]
+      },
+      {
+        "id": "email",
+        "title": "Contacto por e-mail",
+        "paragraphs": [
+          "Se nos enviar uma mensagem sobre suporte ou privacidade, recebemos o seu endereço de e-mail, a mensagem e os ficheiros que decidir anexar. Usamos estas informações apenas para responder e analisar o pedido. Os fornecedores de e-mail processam estas comunicações. Só divulgamos as informações quando a lei assim o exige.",
+          "Guardamos as informações pelo tempo necessário para tratar o pedido ou cumprir uma obrigação legal. Depois, eliminamos esses dados."
+        ]
+      },
+      {
+        "id": "choices",
+        "title": "Gestão e eliminação dos dados",
+        "paragraphs": [
+          "Para apagar os dados locais, escolha a opção de apagar a aplicação nas definições de armazenamento. A opção de desinstalar a aplicação conserva os dados locais. Pode gerir separadamente as cópias de segurança do dispositivo nas definições do sistema.",
+          "Escreva para {{email}} para pedir acesso, correção ou eliminação dos dados partilhados com o suporte, ou para retirar o consentimento, quando aplicável."
+        ]
+      },
+      {
+        "id": "children",
+        "title": "Privacidade das crianças",
+        "paragraphs": [
+          "A aplicação não exige registo e não recolhemos intencionalmente dados pessoais de crianças através da aplicação. Se uma criança tiver partilhado dados pessoais, os pais ou o representante legal podem contactar-nos para receber ajuda ou solicitar a sua eliminação."
+        ]
+      },
+      {
+        "id": "website",
+        "title": "Este site",
+        "paragraphs": [
+          "O GitHub Pages aloja este site e regista os endereços IP dos visitantes por motivos de segurança. O site não coloca cookies nem usa ferramentas de análise ou rastreamento publicitário."
+        ]
+      },
+      {
+        "id": "contact",
+        "title": "Contacto e alterações à política",
+        "paragraphs": [
+          "Para questões ou pedidos de privacidade, escreva para {{email}}. Publicaremos aqui as alterações a esta política e atualizaremos a data indicada."
+        ]
+      }
+    ]
+  },
+  "support": {
+    "lead": "Entre em contacto para obter ajuda com o Jardim do pinyin ou comunicar um problema.",
+    "emailAction": "Enviar e-mail ao suporte",
+    "sections": [
+      {
+        "id": "contact",
+        "title": "Comunicar um problema",
+        "paragraphs": [
+          "Escreva para {{email}} e indique o modelo do iPhone ou iPad e as versões da aplicação e do iOS ou iPadOS. Descreva os passos que levam ao problema, o que esperava que acontecesse e o que aconteceu. Se anexar uma captura de ecrã, oculte qualquer informação que permita a sua identificação."
+        ]
+      },
+      {
+        "id": "offline",
+        "title": "Aprender sem internet",
+        "paragraphs": [
+          "Depois de instalar a aplicação, pode usar as lições, os exemplos de pronúncia, os exercícios de traçado e a pesquisa de pinyin sem ligação à internet. É necessária uma ligação para aceder a este site ou enviar e-mails."
+        ]
+      },
+      {
+        "id": "sound",
+        "title": "Se não ouvir o áudio",
+        "paragraphs": [
+          "Verifique o volume de multimédia durante a reprodução e confirme a saída de áudio, incluindo auscultadores ou dispositivos Bluetooth. Alguns resultados de pesquisa podem não ter um exemplo de áudio."
+        ]
+      },
+      {
+        "id": "progress",
+        "title": "Conservar o progresso",
+        "paragraphs": [
+          "O progresso é guardado no dispositivo. A opção de desinstalar a aplicação conserva esses dados. Escolha a opção de apagar a aplicação apenas se aceitar perder o progresso."
+        ]
+      }
+    ]
+  }
+}

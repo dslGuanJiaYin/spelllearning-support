@@ -1,0 +1,280 @@
+/* 拼音学习公开帮助站共用样式。颜色沿用应用图标的奶油纸色、浅紫和深紫轮廓，供首页、隐私政策和技术支持共用。 */
+:root {
+  color-scheme: light;
+  --paper: #fffdfa;
+  --card: #ffffff;
+  --ink: #2e2337;
+  --body-ink: #413548;
+  --muted: #625568;
+  --purple: #53396f;
+  --purple-dark: #402957;
+  --lavender: #f0e9fa;
+  --line: #e5dbe9;
+  --shell: 62rem;
+  --measure: 69ch;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 100%;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-block-size: 100vh;
+  margin: 0;
+}
+
+a {
+  color: var(--purple);
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  color: var(--purple-dark);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--purple-dark);
+  outline-offset: 3px;
+}
+
+.shell {
+  inline-size: min(100% - 2rem, var(--shell));
+  margin-inline: auto;
+}
+
+/* 键盘用户可跳过站点导航。链接获得焦点时显示在页面最前面。 */
+.skip-link {
+  position: fixed;
+  z-index: 1;
+  inset-block-start: 0.75rem;
+  inset-inline-start: 0.75rem;
+  padding: 0.5rem 0.875rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+}
+
+.skip-link:not(:focus) {
+  inline-size: 1px;
+  block-size: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* 顶部应用标识和文档导航在窄屏换行，阿拉伯语沿阅读方向排列。 */
+.site-header {
+  background: var(--card);
+  border-block-end: 1px solid var(--line);
+}
+
+.header-inner,
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-block: 0.75rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-block-size: 44px;
+  color: var(--ink);
+  font-size: 1.05rem;
+  font-weight: 720;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.brand img {
+  flex: none;
+  inline-size: 40px;
+  block-size: 40px;
+  border-radius: 0.65rem;
+}
+
+.site-nav,
+.site-nav ul,
+.language-nav ul,
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a,
+.language-nav a,
+.language-nav span[aria-current] {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding-inline: 0.75rem;
+  border-radius: 0.55rem;
+  color: var(--muted);
+  font-size: 0.91rem;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.language-nav a:hover {
+  color: var(--purple-dark);
+  background: var(--lavender);
+  text-decoration: underline;
+}
+
+.site-nav a[aria-current],
+.language-nav [aria-current] {
+  color: var(--purple-dark);
+  background: var(--lavender);
+  font-weight: 680;
+}
+
+/* 标题区域强调当前文档。正文用适合连续阅读的行宽和留白显示章节。 */
+.page-main {
+  flex: 1;
+  padding-block: clamp(1.5rem, 4.5vw, 3.75rem) clamp(2rem, 6vw, 4.5rem);
+}
+
+.page-heading {
+  padding: clamp(1.25rem, 4vw, 3rem);
+  border: 1px solid var(--line);
+  border-radius: clamp(1rem, 2.5vw, 1.5rem);
+  background: linear-gradient(150deg, #f2ebfa 8%, #fff2ed 100%);
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 760;
+}
+
+h2 {
+  margin-block: 0 0.65rem;
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  font-weight: 710;
+}
+
+h3 {
+  margin-block: 1.5rem 0.5rem;
+  font-size: 1.1rem;
+}
+
+.page-heading p {
+  max-inline-size: var(--measure);
+  margin-block: 0.75rem 0;
+  color: var(--muted);
+}
+
+.lead {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+.document {
+  padding-block-start: 1.75rem;
+  padding-inline: clamp(0rem, 3.5vw - 1rem, 2.5rem);
+  color: var(--body-ink);
+  overflow-wrap: anywhere;
+}
+
+.document section {
+  max-inline-size: var(--measure);
+  padding-block: 1.5rem;
+  border-block-end: 1px solid var(--line);
+}
+
+.document section:first-child {
+  padding-block-start: 0.5rem;
+}
+
+.document section:last-child {
+  border-block-end: 0;
+}
+
+.document h2,
+.document h3 {
+  color: var(--ink);
+}
+
+.document p,
+.document ul,
+.document ol {
+  max-inline-size: var(--measure);
+  margin-block: 0.65rem 0;
+}
+
+.document li + li {
+  margin-block-start: 0.3rem;
+}
+
+/* 邮箱地址使用从左到右的独立文字方向，外层句子继续沿文档语言排列。 */
+.email {
+  direction: ltr;
+  unicode-bidi: isolate;
+  overflow-wrap: anywhere;
+}
+
+.actions {
+  gap: 0.75rem;
+  margin-block-start: 1.25rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding: 0.5rem 0.95rem;
+  background: var(--purple);
+  border: 1px solid var(--purple);
+  border-radius: 0.625rem;
+  color: white;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--purple-dark);
+  color: white;
+}
+
+/* 语言选项在小屏上换行，每个选项使用对应语言的自称。 */
+.site-footer {
+  border-block-start: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.91rem;
+}
+
+.footer-inner {
+  padding-block: 1.25rem;
+}
+
+.footer-inner p {
+  margin-block: 0;
+}
+
+.language-nav {
+  padding-block: 0.5rem;
+}

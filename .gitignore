@@ -1,0 +1,3 @@
+# 本地预览产物与 Python 缓存。
+/dist/
+/__pycache__/
